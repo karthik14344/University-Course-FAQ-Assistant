@@ -1,0 +1,98 @@
+Department of Computer Science - Campus Facilities and Resources
+
+Computer Labs:
+The CS department has 5 well-equipped computer labs available for students.
+
+Computer Lab 1 (Room CS-L01, Ground Floor):
+- 60 workstations with Intel i5 processors, 16GB RAM, Ubuntu 22.04
+- Used for CS101 lab sessions
+- Open hours: 8:00 AM - 8:00 PM on weekdays, 9:00 AM - 5:00 PM on Saturdays
+- Lab In-charge: Mr. Rajesh Nair (rajesh.nair@nit-example.edu)
+
+Computer Lab 2 (Room CS-L02, Ground Floor):
+- 50 workstations with Intel i7 processors, 16GB RAM, dual-boot Windows 11 and Ubuntu 22.04
+- Used for CS201 and CS302 lab sessions
+- Open hours: 8:00 AM - 8:00 PM on weekdays
+- Lab In-charge: Ms. Deepa Krishnan (deepa.k@nit-example.edu)
+
+Computer Lab 3 (Room CS-L03, 1st Floor):
+- 40 workstations with Intel i7 processors, 32GB RAM, installed with database tools (MySQL, PostgreSQL, MongoDB)
+- Used for CS301 lab sessions and database projects
+- Open hours: 8:00 AM - 9:00 PM on weekdays
+- Lab In-charge: Mr. Sanjay Gupta (sanjay.gupta@nit-example.edu)
+
+AI/ML Lab (Room CS-410, 4th Floor):
+- 30 high-performance workstations with NVIDIA RTX 3080 GPUs, 64GB RAM
+- 2 servers with NVIDIA A100 GPUs for deep learning research
+- Installed with TensorFlow, PyTorch, CUDA toolkit, Jupyter notebooks
+- Used for CS401, CS451 lab sessions and research
+- Access: CS401/CS451 students and research scholars
+- Open hours: 8:00 AM - 10:00 PM on weekdays
+- Lab In-charge: Dr. Meera Nair (meera.nair@nit-example.edu)
+
+Network Lab (Room CS-N01, 1st Floor):
+- 25 workstations configured for networking experiments
+- Cisco routers, switches, and network simulation tools (GNS3, Packet Tracer)
+- Used for CS402 lab sessions
+- Open hours: 9:00 AM - 6:00 PM on weekdays
+- Lab In-charge: Dr. Suresh Menon (suresh.menon@nit-example.edu)
+
+Library Resources:
+The Central Library provides extensive resources for CS students.
+- Over 5,000 books related to Computer Science
+- Online access to IEEE Xplore, ACM Digital Library, Springer, and ScienceDirect
+- 24/7 access to e-books and digital resources through library portal (library.nit-example.edu)
+- Physical library hours: 8:00 AM - 10:00 PM on weekdays, 9:00 AM - 6:00 PM on weekends
+- Separate reading rooms and discussion rooms available for group study
+- Book borrowing limit: 5 books for undergraduates, 8 books for postgraduates, 12 for PhD scholars
+- Borrowing period: 14 days (renewable twice if no pending reservations)
+
+Software and Licenses:
+The department provides free access to the following software:
+- JetBrains IDEs (IntelliJ, PyCharm, WebStorm) through educational license
+- Microsoft Office 365 and Azure credits for students
+- GitHub Student Developer Pack
+- MATLAB and Simulink
+- AutoCAD (for interdisciplinary projects)
+- Grammarly Premium for thesis writing
+
+Internet and Wi-Fi:
+- Campus-wide Wi-Fi network "NIT-Campus" available in all buildings
+- Speed: 100 Mbps shared bandwidth per building
+- Login credentials provided during orientation
+- Eduroam network available for visiting researchers
+- Wired Ethernet connections available in all labs (1 Gbps)
+
+Student Clubs and Activities:
+- Coding Club: Weekly competitive programming contests, mentored by Dr. Priya Sharma
+  Meets every Saturday, 2:00 PM - 5:00 PM in Computer Lab 2
+- AI/ML Club: Monthly workshops on latest AI trends, mentored by Dr. Meera Nair
+  Meets first Sunday of each month, 10:00 AM - 1:00 PM in AI/ML Lab
+- Cybersecurity Club: CTF competitions and security workshops, mentored by Dr. Arjun Reddy
+  Meets every alternate Friday, 4:00 PM - 6:00 PM in Network Lab
+- Open Source Club: Contributing to open source projects, mentored by Dr. Kavitha Rajan
+  Meets every Wednesday, 5:00 PM - 7:00 PM in Computer Lab 1
+- Hackathon Team: Participates in national and international hackathons
+  Contact: hackathon@nit-example.edu
+
+Placement Cell:
+The Training and Placement Cell assists students with career opportunities.
+- Average placement rate for CS students: 92%
+- Average package: Rs. 12 LPA (Lakhs Per Annum)
+- Highest package (2024): Rs. 45 LPA
+- Top recruiters: Google, Microsoft, Amazon, Flipkart, TCS, Infosys, Wipro, Goldman Sachs
+- Pre-placement training starts in Semester 5 (aptitude, coding, and soft skills)
+- Internship assistance available from Semester 6 onwards
+- Placement season: August to February
+- Contact: placement@nit-example.edu, Room A-201, Administrative Block
+
+Hostel and Accommodation:
+- Separate hostels for male and female students
+- Single and double occupancy rooms available
+- All rooms equipped with study table, chair, bed, wardrobe, and Wi-Fi
+- Common room with TV, indoor games, and study area
+- Mess facility with breakfast, lunch, snacks, and dinner
+- Mess fee: Rs. 3,500 per month
+- Hostel fee: Rs. 15,000 per semester (double occupancy), Rs. 25,000 per semester (single occupancy)
+- Laundry service available at Rs. 500 per month
+- 24/7 security and CCTV surveillance

@@ -1,0 +1,77 @@
+Department of Computer Science - Admission Information
+
+Undergraduate Admission (B.Tech in Computer Science)
+
+Eligibility Criteria:
+- Candidates must have completed 10+2 (Higher Secondary) with Physics, Chemistry, and Mathematics as core subjects.
+- Minimum aggregate score of 60% in 10+2 examinations (55% for reserved categories).
+- Valid score in the Joint Entrance Examination (JEE Main) or state-level engineering entrance examination.
+
+Application Process:
+1. Register on the university admission portal at admissions.nit-example.edu between March 1 and May 31 each year.
+2. Fill out the online application form with personal, academic, and entrance exam details.
+3. Upload scanned copies of marksheets, entrance exam scorecard, photograph, and signature.
+4. Pay the application fee of Rs. 1000 (Rs. 500 for SC/ST/PwD candidates) via online payment.
+5. Counseling rounds are conducted in June-July based on entrance exam rank.
+6. Document verification and seat allotment during counseling.
+
+Selection Process:
+Admission is based on merit determined by entrance examination rank. The university conducts three rounds of counseling. Candidates must be present during the counseling round with original documents for verification.
+
+Required Documents for Admission:
+- 10th and 12th marksheets and certificates (original and 3 photocopies)
+- Entrance exam admit card and scorecard
+- Category certificate (if applicable)
+- Migration certificate from previous institution
+- Transfer certificate
+- 6 passport-size photographs
+- Aadhaar card copy
+- Medical fitness certificate
+
+Postgraduate Admission (M.Tech in Computer Science)
+
+Specializations Offered:
+- M.Tech in Artificial Intelligence and Machine Learning
+- M.Tech in Data Science
+- M.Tech in Cybersecurity
+
+Eligibility Criteria:
+- B.Tech/B.E. in Computer Science, Information Technology, or related discipline with minimum 60% aggregate (55% for reserved categories).
+- Valid GATE score in Computer Science (CS) or Information Technology (IT).
+
+Application Process:
+1. Applications open on February 1 and close on April 30 each year.
+2. Apply online at admissions.nit-example.edu/mtech
+3. Application fee: Rs. 1500 (Rs. 750 for reserved categories)
+4. Shortlisted candidates are called for interview in May.
+5. Final selection based on GATE score (70%) and interview performance (30%).
+
+PhD Admission (Computer Science)
+
+Eligibility:
+- M.Tech in relevant discipline with minimum 65% aggregate, OR
+- B.Tech with minimum 75% aggregate and valid GATE score
+- NET/JRF qualified candidates are given preference
+
+Research Areas:
+- Machine Learning and Deep Learning
+- Natural Language Processing
+- Computer Vision
+- Distributed Systems
+- Cybersecurity
+- Data Mining and Big Data Analytics
+
+Application: Applications are accepted twice a year (January and July). Contact the department office at cs-phd@nit-example.edu for details.
+
+Scholarships and Financial Aid:
+- Merit-based scholarships for top 10% students in each year (tuition fee waiver)
+- Need-based financial aid covering up to 75% of fees
+- Research assistantships for M.Tech and PhD students (Rs. 12,400 - Rs. 35,000 per month)
+- Industry-sponsored scholarships from partner companies (TCS, Infosys, Wipro)
+- Sports and cultural achievement scholarships
+
+Contact Information:
+Admission Office: Room A-101, Administrative Block
+Phone: +91-1234-567890
+Email: admissions@nit-example.edu
+Office Hours: Monday to Friday, 9:00 AM - 5:00 PM

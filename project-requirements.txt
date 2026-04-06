@@ -1,0 +1,18 @@
+Assignment-1: Retrieval-Augmented Generation (RAG) for Domain-Speciϐic  Question Answering 
+Objective: The objective of this assignment is to design and implement a Retrieval Augmented Generation (RAG) system capable of answering user queries using a domain speciϐic knowledge base. 
+Problem Statement: Large Language Models sometimes generate incorrect responses  due to lack of domain knowledge. Retrieval-Augmented Generation (RAG) mitigates this  limitation by retrieving relevant documents from an external knowledge source and  injecting them into the prompt context before generating a response.  Students must design and implement a RAG-based application for a domain of their choice.  • Healthcare knowledge assistant  
+• Legal document assistant  
+• University course assistant  
+• Research paper assistant  
+• Financial advisory assistant  
+• Technical documentation assistant  
+• Customer support knowledge base  
+Required System Components 
+• Document ingestion and preprocessing  
+• Text chunking strategy (use different chunk sizes)  
+• Embedding generation (use different embedding models – Huggingface and others, try  different embedding dimensions, etc.)  
+• Vector database storage and retrieval (use at least two vector database)  • Prompt engineering with retrieved context (semantic search and ranking)  • LLM-based answer generation (use different LLMs – e.g. LLaMA-3.1, Gemma-3, GPT style  open models, etc.) 
+Deliverables
+• Complete source code with modular design
+• Comparative evaluation of at least two system conβigurations
+• Example output demonstrating the system.

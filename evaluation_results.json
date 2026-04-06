@@ -1,0 +1,216 @@
+[
+  {
+    "config_name": "Config A",
+    "description": "MiniLM embeddings + Small chunks (200) + ChromaDB + LLaMA 3.1",
+    "avg_keyword_recall": 0.4083,
+    "avg_retrieval_relevance": 0.6375,
+    "avg_retrieval_time": 0.0271,
+    "avg_generation_time": 2.2805,
+    "total_questions": 8,
+    "results": [
+      {
+        "question": "What are the prerequisites for the Machine Learning course?",
+        "answer": "The prerequisites for the Machine Learning course (CS401) are CS201 and MA201 (Linear Algebra).",
+        "keyword_recall": 0.75,
+        "retrieval_relevance": 1.0,
+        "timing": {
+          "retrieval_time": 0.051,
+          "generation_time": 0.416,
+          "total_time": 0.467
+        },
+        "num_retrieved": 5
+      },
+      {
+        "question": "Who is the Head of Department and what is their email?",
+        "answer": "I don't have enough information to answer that question based on the available documents. The faculty information is available, but it does not specify the Head of Department or their email.",
+        "keyword_recall": 0.0,
+        "retrieval_relevance": 0.0,
+        "timing": {
+          "retrieval_time": 0.022,
+          "generation_time": 0.354,
+          "total_time": 0.376
+        },
+        "num_retrieved": 5
+      },
+      {
+        "question": "What is the minimum attendance requirement?",
+        "answer": "The minimum attendance requirement is 75%.",
+        "keyword_recall": 0.6666666666666666,
+        "retrieval_relevance": 1.0,
+        "timing": {
+          "retrieval_time": 0.024,
+          "generation_time": 0.288,
+          "total_time": 0.312
+        },
+        "num_retrieved": 5
+      },
+      {
+        "question": "How is CGPA calculated?",
+        "answer": "CGPA is calculated as the sum of (Grade Points \u00d7 Credits for each course) divided by the Total Credits. \n\nFor example, if a student scores A in a 4-credit course and B in a 3-credit course, the calculation would be:\n\nCGPA = (9\u00d74 + 8\u00d73) / (4+3) = (36+24)/7 = 8.57",
+        "keyword_recall": 0.75,
+        "retrieval_relevance": 1.0,
+        "timing": {
+          "retrieval_time": 0.03,
+          "generation_time": 0.437,
+          "total_time": 0.466
+        },
+        "num_retrieved": 5
+      },
+      {
+        "question": "What facilities does the AI/ML Lab have?",
+        "answer": "The AI/ML Lab (Room CS-410, 4th Floor) has the following facilities:\n\n- 30 high-performance workstations with NVIDIA RTX 3080 GPUs, 64GB RAM\n- 2 servers with NVIDIA A100 GPUs for deep learning research",
+        "keyword_recall": 0.6,
+        "retrieval_relevance": 0.6,
+        "timing": {
+          "retrieval_time": 0.022,
+          "generation_time": 1.468,
+          "total_time": 1.49
+        },
+        "num_retrieved": 5
+      },
+      {
+        "question": "What is the application fee for B.Tech admission?",
+        "answer": "I don't have enough information to answer that question based on the available documents. The provided context only mentions application fees for PhD and M.Tech admissions, but not for B.Tech admission.",
+        "keyword_recall": 0.0,
+        "retrieval_relevance": 0.5,
+        "timing": {
+          "retrieval_time": 0.028,
+          "generation_time": 14.606,
+          "total_time": 14.634
+        },
+        "num_retrieved": 5
+      },
+      {
+        "question": "What is the placement record of the CS department?",
+        "answer": "The placement record of the CS department is as follows: \n- Average placement rate for CS students: 92%\n- Average package: Rs. 12 LPA (Lakhs Per Annum)",
+        "keyword_recall": 0.5,
+        "retrieval_relevance": 0.5,
+        "timing": {
+          "retrieval_time": 0.022,
+          "generation_time": 0.285,
+          "total_time": 0.307
+        },
+        "num_retrieved": 5
+      },
+      {
+        "question": "When are the office hours for Dr. Priya Sharma?",
+        "answer": "I don't have enough information to answer that question based on the available documents.",
+        "keyword_recall": 0.0,
+        "retrieval_relevance": 0.5,
+        "timing": {
+          "retrieval_time": 0.018,
+          "generation_time": 0.39,
+          "total_time": 0.408
+        },
+        "num_retrieved": 5
+      }
+    ]
+  },
+  {
+    "config_name": "Config B",
+    "description": "BGE-Small embeddings + Large chunks (1000) + FAISS + Qwen3-32B",
+    "avg_keyword_recall": 1.0,
+    "avg_retrieval_relevance": 0.9688,
+    "avg_retrieval_time": 0.0355,
+    "avg_generation_time": 11.4558,
+    "total_questions": 8,
+    "results": [
+      {
+        "question": "What are the prerequisites for the Machine Learning course?",
+        "answer": "<think>\nOkay, the student is asking about the prerequisites for the Machine Learning course. Let me check the context provided.\n\nLooking at the courses.txt entry for CS401: Machine Learning, the prerequisites are listed as CS201 and MA201 (Linear Algebra). So I need to make sure I include both of those. The answer should specify the course codes and names. Let me confirm there's no other mention of prerequisites elsewhere that might add more details. The other sources don't seem relevant here. The admissions.txt files talk about eligibility for postgraduate programs, which isn't what the student is asking. So the answer is straightforward from the CS401 description. Just need to present the prerequisites clearly.\n</think>\n\nThe prerequisites for the Machine Learning course (CS401) are **CS201** (likely \"Data Structures and Algorithms\") and **MA201** (Linear Algebra). These are specified in the course description from the university's course catalog.",
+        "keyword_recall": 1.0,
+        "retrieval_relevance": 0.75,
+        "timing": {
+          "retrieval_time": 0.024,
+          "generation_time": 0.588,
+          "total_time": 0.613
+        },
+        "num_retrieved": 5
+      },
+      {
+        "question": "Who is the Head of Department and what is their email?",
+        "answer": "<think>\nOkay, let's see. The student is asking for the Head of the Department and their email. I need to look through the provided context to find this information.\n\nLooking at the sources, there's a faculty.txt with relevance 0.567. In there, Dr. Ramesh Kumar is listed as the Professor and Head of Department. His email is ramesh.kumar@nit-example.edu. That seems to be the answer. I should check if there's any other mention of the HoD in other files, but the other faculty entries don't mention anyone else as HoD. The admissions.txt and campus_facilities.txt don't have that info. So the answer is Dr. Ramesh Kumar with his email.\n</think>\n\nThe Head of the Department is Dr. Ramesh Kumar. His email is **ramesh.kumar@nit-example.edu**.",
+        "keyword_recall": 1.0,
+        "retrieval_relevance": 1.0,
+        "timing": {
+          "retrieval_time": 0.037,
+          "generation_time": 0.565,
+          "total_time": 0.602
+        },
+        "num_retrieved": 5
+      },
+      {
+        "question": "What is the minimum attendance requirement?",
+        "answer": "<think>\nOkay, the student is asking about the minimum attendance requirement. Let me check the context provided.\n\nLooking at the academic policies, specifically the attendance policy section. The first point says that a minimum of 75% attendance is mandatory in all courses, including lectures and labs. Also, there's a mention that students with attendance below 75% can't sit for the end-semester exam. So the answer should be 75%. I need to make sure there's no other part of the context that contradicts or adds more details. The other sections like backlog, exams, registration don't seem relevant here. The hostel info is unrelated. So the answer is clear: 75% is the minimum required attendance.\n</think>\n\nThe minimum attendance requirement is **75%** in all courses (lectures + labs). Students with attendance below 75% are not allowed to sit for the end-semester examination.",
+        "keyword_recall": 1.0,
+        "retrieval_relevance": 1.0,
+        "timing": {
+          "retrieval_time": 0.028,
+          "generation_time": 6.731,
+          "total_time": 6.759
+        },
+        "num_retrieved": 5
+      },
+      {
+        "question": "How is CGPA calculated?",
+        "answer": "<think>\nOkay, the student is asking how CGPA is calculated. Let me check the context provided.\n\nLooking at the academic_policies.txt, there's a section on CGPA Calculation. The example given is when a student gets an A in a 4-credit course and a B in a 3-credit course. The calculation is (9\u00d74 + 8\u00d73) divided by (4+3), which equals 8.57. \n\nSo the formula is the sum of each course's grade points multiplied by their credits, divided by the total number of credits. I should explain the grade points first, maybe reference the grading scale. But the student specifically asked about the calculation method, so focus on that. Mention the formula and maybe the example to clarify. Also, note the minimum requirements if needed, but the question is about calculation. The answer should be concise, include the formula, and the example from the context.\n</think>\n\nCGPA is calculated using the formula:  \n**CGPA = Sum of (Grade Points \u00d7 Credits for each course) / Total Credits**  \n\nFor example, if a student scores an **A (9 points)** in a 4-credit course and a **B (8 points)** in a 3-credit course:  \nCGPA = (9\u00d74 + 8\u00d73) / (4+3) = (36 + 24)/7 = **8.57**.  \n\nThe grade points are assigned based on the 10-point scale (e.g., S=10, A=9, B=8, etc.), and the total credits are the sum of credits for all courses in the semester.",
+        "keyword_recall": 1.0,
+        "retrieval_relevance": 1.0,
+        "timing": {
+          "retrieval_time": 0.033,
+          "generation_time": 14.095,
+          "total_time": 14.128
+        },
+        "num_retrieved": 5
+      },
+      {
+        "question": "What facilities does the AI/ML Lab have?",
+        "answer": "<think>\nOkay, the student is asking about the facilities in the AI/ML Lab. Let me check the context provided.\n\nLooking at the campus_facilities.txt with relevance 0.731, there's a section on the AI/ML Lab (Room CS-410, 4th Floor). It lists 30 high-performance workstations with NVIDIA RTX 3080 GPUs and 64GB RAM. There are also 2 servers with NVIDIA A100 GPUs for deep learning research. The software installed includes TensorFlow, PyTorch, CUDA toolkit, and Jupyter notebooks. The lab is used for CS401 and CS451 labs and research. Open hours are 8 AM to 10 PM weekdays. The in-charge is Dr. Meera Nair.\n\nAnother source, faculty.txt, mentions Dr. Meera Nair's office is in CS-401 and her contact info, which might be useful if the student needs to reach out. The courses CS401 and CS451 are taught by her, which aligns with the lab's usage mentioned.\n\nI need to present this info clearly. Start with the location, then hardware specs, software tools, usage, hours, and contact. Make sure to mention both workstations and servers, GPU details, and the specific courses associated. Avoid extra details not in the context. Check if all info is covered and formatted concisely.\n</think>\n\nThe AI/ML Lab (Room CS-410, 4th Floor) is equipped with:  \n- **30 high-performance workstations** with NVIDIA RTX 3080 GPUs and 64GB RAM.  \n- **2 servers** with NVIDIA A100 GPUs for deep learning research.  \n- Software tools: **TensorFlow, PyTorch, CUDA toolkit, Jupyter notebooks**.  \n- Used for **CS401 (Machine Learning)** and **CS451 (Artificial Intelligence)** lab sessions, as well as research.  \n- **Open hours**: 8:00 AM \u2013 10:00 PM on weekdays.  \n- **Lab In-charge**: Dr. Meera Nair (Email: [meera.nair@nit-example.edu](mailto:meera.nair@nit-example.edu)).  \n\nThis lab supports advanced AI/ML projects and research with its high-performance computing infrastructure.",
+        "keyword_recall": 1.0,
+        "retrieval_relevance": 1.0,
+        "timing": {
+          "retrieval_time": 0.055,
+          "generation_time": 10.494,
+          "total_time": 10.549
+        },
+        "num_retrieved": 5
+      },
+      {
+        "question": "What is the application fee for B.Tech admission?",
+        "answer": "<think>\nOkay, let's see. The student is asking about the application fee for B.Tech admission in the Computer Science department at NIT.\n\nFirst, I need to check the context provided. The user mentioned that the answer should be based only on the given context. Let me look through the sources again.\n\nLooking at the first source under \"Undergraduate Admission (B.Tech in Computer Science)\", there's a section on the application process. Step 4 mentions the application fee. It says, \"Pay the application fee of Rs. 1000 (Rs. 500 for SC/ST/PwD candidates) via online payment.\"\n\nSo the standard fee is Rs. 1000, and for reserved categories (SC/ST/PwD), it's Rs. 500. The answer should include both amounts and specify the categories. I need to make sure there's no other mention of fees elsewhere that might contradict this. Scanning through the other sections, the postgraduate and PhD fees are different, but the B.Tech is clearly stated here. No other parts of the context mention B.Tech application fees again. \n\nTherefore, the correct answer is Rs. 1000 for general candidates and Rs. 500 for SC/ST/PwD. The answer should be concise, just stating the fees as per the context without adding extra information.\n</think>\n\nThe application fee for B.Tech admission in the Department of Computer Science is **Rs. 1000** for general candidates and **Rs. 500** for SC/ST/PwD candidates.",
+        "keyword_recall": 1.0,
+        "retrieval_relevance": 1.0,
+        "timing": {
+          "retrieval_time": 0.03,
+          "generation_time": 23.003,
+          "total_time": 23.033
+        },
+        "num_retrieved": 5
+      },
+      {
+        "question": "What is the placement record of the CS department?",
+        "answer": "<think>\nOkay, the student is asking about the placement record of the CS department. Let me check the context provided.\n\nLooking at the first source from campus_facilities.txt, there's a section on the Placement Cell. It mentions the average placement rate for CS students is 92%. The average package is 12 LPA, and the highest package in 2024 was 45 LPA. Top recruiters include big companies like Google, Microsoft, Amazon, etc. Also, pre-placement training starts in Semester 5, internships from Semester 6, and the placement season is August to February. Contact details are there too.\n\nI need to present this information clearly. The answer should include the key stats: placement rate, average and highest packages, top recruiters, and maybe the placement season. I should avoid adding unrelated details like contact info unless necessary. The user didn't ask for that, but maybe mention the training and internship assistance as part of the support provided. Let me structure it concisely.\n</think>\n\nThe CS department has a strong placement record with an **average placement rate of 92%** for students. Key details include:  \n- **Average package**: \u20b912 LPA (Lakhs Per Annum).  \n- **Highest package (2024)**: \u20b945 LPA.  \n- **Top recruiters**: Google, Microsoft, Amazon, Flipkart, TCS, Infosys, Wipro, and Goldman Sachs.  \n\nThe Placement Cell offers **pre-placement training starting in Semester 5** (covering aptitude, coding, and soft skills) and **internship assistance from Semester 6 onwards**. The placement season typically runs from **August to February**.",
+        "keyword_recall": 1.0,
+        "retrieval_relevance": 1.0,
+        "timing": {
+          "retrieval_time": 0.041,
+          "generation_time": 16.239,
+          "total_time": 16.279
+        },
+        "num_retrieved": 5
+      },
+      {
+        "question": "When are the office hours for Dr. Priya Sharma?",
+        "answer": "<think>\nOkay, let's see. The student is asking about the office hours for Dr. Priya Sharma. I need to check the context provided to find that information.\n\nLooking through the sources, the first entry is about Dr. Priya Sharma. Let me scan through that. Here it says she's an Associate Professor with courses CS201 and CS502. Her office is in Room CS-205 on the 2nd floor. Then, under Office Hours, it says Tuesday and Friday from 2:00 PM to 4:00 PM. That's the information needed. \n\nI should make sure there's no other mention of her office hours elsewhere, but since the question is specific to her, and the context only lists her office hours once, that's the correct answer. The other faculty members have their own office hours, but they're not relevant here. The answer should include the days and times clearly.\n</think>\n\nDr. Priya Sharma's office hours are **Tuesday and Friday from 2:00 PM to 4:00 PM**. She is located in **Room CS-205, CS Building, 2nd Floor**. For other details or to contact her, you can use her email: **priya.sharma@nit-example.edu** or phone: **+91-1234-567802**.",
+        "keyword_recall": 1.0,
+        "retrieval_relevance": 1.0,
+        "timing": {
+          "retrieval_time": 0.036,
+          "generation_time": 19.931,
+          "total_time": 19.967
+        },
+        "num_retrieved": 5
+      }
+    ]
+  }
+]

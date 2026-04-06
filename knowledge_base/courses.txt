@@ -1,0 +1,71 @@
+Department of Computer Science - Course Catalog
+
+CS101: Introduction to Programming
+Credits: 4
+Prerequisites: None
+Description: This foundational course introduces students to programming concepts using Python. Topics include variables, data types, control structures (if-else, loops), functions, file handling, and basic object-oriented programming. Students will complete weekly coding assignments and a final project.
+Assessment: 30% Assignments, 20% Midterm Exam, 10% Lab Work, 40% Final Exam
+Instructor: Dr. Ramesh Kumar
+Schedule: Monday and Wednesday, 9:00 AM - 10:30 AM, Room CS-101
+Lab: Friday, 2:00 PM - 4:00 PM, Computer Lab 1
+Textbook: "Python Crash Course" by Eric Matthes
+
+CS201: Data Structures and Algorithms
+Credits: 4
+Prerequisites: CS101
+Description: This course covers fundamental data structures including arrays, linked lists, stacks, queues, trees, graphs, and hash tables. Algorithm topics include sorting, searching, recursion, dynamic programming, and graph algorithms. Emphasis is placed on time and space complexity analysis using Big-O notation.
+Assessment: 25% Assignments, 20% Midterm Exam, 15% Lab Work, 40% Final Exam
+Instructor: Dr. Priya Sharma
+Schedule: Tuesday and Thursday, 10:00 AM - 11:30 AM, Room CS-201
+Lab: Wednesday, 3:00 PM - 5:00 PM, Computer Lab 2
+Textbook: "Introduction to Algorithms" by Cormen, Leiserson, Rivest, and Stein
+
+CS301: Database Management Systems
+Credits: 4
+Prerequisites: CS201
+Description: Students learn relational database concepts, SQL programming, normalization, transaction management, and indexing. The course also covers NoSQL databases, database design principles, and an introduction to distributed databases. Hands-on projects involve designing and implementing a complete database application.
+Assessment: 25% Assignments, 15% Midterm Exam, 20% Project, 40% Final Exam
+Instructor: Dr. Anita Desai
+Schedule: Monday and Wednesday, 11:00 AM - 12:30 PM, Room CS-301
+Lab: Thursday, 2:00 PM - 4:00 PM, Computer Lab 3
+Textbook: "Database System Concepts" by Silberschatz, Korth, and Sudarshan
+
+CS302: Operating Systems
+Credits: 4
+Prerequisites: CS201
+Description: This course covers operating system concepts including process management, memory management, file systems, CPU scheduling, deadlocks, and inter-process communication. Students implement system-level programs in C and work with Linux-based systems.
+Assessment: 25% Assignments, 20% Midterm Exam, 15% Lab Work, 40% Final Exam
+Instructor: Dr. Vikram Patel
+Schedule: Tuesday and Thursday, 2:00 PM - 3:30 PM, Room CS-302
+Lab: Friday, 10:00 AM - 12:00 PM, Computer Lab 2
+Textbook: "Operating System Concepts" by Silberschatz, Galvin, and Gagne
+
+CS401: Machine Learning
+Credits: 4
+Prerequisites: CS201, MA201 (Linear Algebra)
+Description: An introduction to machine learning covering supervised learning (regression, classification, SVM, decision trees, random forests), unsupervised learning (clustering, dimensionality reduction), and neural networks. Students use Python with scikit-learn, pandas, and TensorFlow for practical implementations.
+Assessment: 20% Assignments, 15% Midterm Exam, 25% Project, 40% Final Exam
+Instructor: Dr. Meera Nair
+Schedule: Monday and Wednesday, 2:00 PM - 3:30 PM, Room CS-401
+Lab: Tuesday, 4:00 PM - 6:00 PM, AI Lab
+Textbook: "Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow" by Aurélien Géron
+
+CS402: Computer Networks
+Credits: 3
+Prerequisites: CS302
+Description: This course covers the fundamentals of computer networking including the OSI model, TCP/IP protocol suite, routing algorithms, network security basics, socket programming, and wireless networks. Students complete practical assignments involving network configuration and packet analysis using Wireshark.
+Assessment: 30% Assignments, 20% Midterm Exam, 10% Lab Work, 40% Final Exam
+Instructor: Dr. Suresh Menon
+Schedule: Wednesday and Friday, 9:00 AM - 10:30 AM, Room CS-402
+Lab: Monday, 4:00 PM - 5:30 PM, Network Lab
+Textbook: "Computer Networking: A Top-Down Approach" by Kurose and Ross
+
+CS451: Artificial Intelligence
+Credits: 4
+Prerequisites: CS401
+Description: Advanced topics in AI including search algorithms, knowledge representation, natural language processing, computer vision, reinforcement learning, and generative AI. The course includes a significant project component where students build an AI application.
+Assessment: 15% Assignments, 15% Midterm Exam, 30% Project, 40% Final Exam
+Instructor: Dr. Meera Nair
+Schedule: Tuesday and Thursday, 11:00 AM - 12:30 PM, Room CS-401
+Lab: Wednesday, 10:00 AM - 12:00 PM, AI Lab
+Textbook: "Artificial Intelligence: A Modern Approach" by Russell and Norvig

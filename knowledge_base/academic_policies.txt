@@ -1,0 +1,78 @@
+Department of Computer Science - Academic Policies
+
+Grading System:
+The university follows a 10-point CGPA (Cumulative Grade Point Average) grading system.
+Grade Points:
+- S (Outstanding): 10 points (90-100%)
+- A (Excellent): 9 points (80-89%)
+- B (Good): 8 points (70-79%)
+- C (Average): 7 points (60-69%)
+- D (Below Average): 6 points (50-59%)
+- E (Pass): 5 points (40-49%)
+- F (Fail): 0 points (Below 40%)
+
+CGPA Calculation:
+CGPA = Sum of (Grade Points × Credits for each course) / Total Credits
+Example: If a student scores A in a 4-credit course and B in a 3-credit course:
+CGPA = (9×4 + 8×3) / (4+3) = (36+24)/7 = 8.57
+
+Minimum Requirements:
+- Students must maintain a minimum CGPA of 5.0 to remain in good academic standing.
+- A CGPA below 5.0 for two consecutive semesters leads to academic probation.
+- Students on academic probation must improve their CGPA within one semester or face dismissal.
+
+Attendance Policy:
+- Minimum 75% attendance is mandatory in all courses (lectures + labs).
+- Students with attendance below 75% will not be allowed to sit for the end-semester examination.
+- Medical leave can be granted with valid medical certificates submitted within 7 days of returning to campus.
+- A maximum of 10 days medical leave per semester is allowed.
+- Students with attendance between 65% and 75% may be allowed to appear for exams with a penalty of 5% marks deduction, subject to HOD approval.
+- Attendance is tracked through biometric systems installed in all classrooms and labs.
+
+Examination Policy:
+- Each semester has two main examinations: Midterm (Week 8) and End-Semester (Week 16).
+- Midterm exams are typically 1.5 hours duration.
+- End-semester exams are 3 hours duration.
+- Students must carry their university ID card to all examinations.
+- Use of mobile phones or electronic devices during exams is strictly prohibited and may result in exam cancellation.
+- Re-examination is allowed only for students who miss exams due to medical emergencies, with proper documentation.
+- Make-up exams must be taken within 2 weeks of the original exam date.
+
+Course Registration:
+- Course registration opens 2 weeks before each semester begins.
+- Students must register for courses through the online portal (erp.nit-example.edu).
+- Minimum credit load per semester: 16 credits
+- Maximum credit load per semester: 26 credits
+- Students with CGPA above 8.5 may register for up to 30 credits with advisor approval.
+- Course add/drop period: First 2 weeks of the semester.
+- After the add/drop period, course withdrawal is allowed until Week 10 with a "W" grade (no GPA impact).
+
+Academic Integrity:
+- Plagiarism in assignments, projects, or exams is a serious offense.
+- First offense: Zero marks in the assignment and written warning.
+- Second offense: F grade in the course.
+- Third offense: Suspension for one semester.
+- All code submissions are checked using automated plagiarism detection tools.
+- Students are encouraged to discuss concepts but must submit their own original work.
+
+Project and Thesis Guidelines:
+- B.Tech final year project is mandatory (8 credits, spans two semesters).
+- Students work in groups of 2-4 under a faculty advisor.
+- Project proposal must be submitted by Week 4 of Semester 7.
+- Mid-project review in Semester 7 (Week 12) and final presentation in Semester 8 (Week 14).
+- M.Tech thesis (16 credits) must include a publishable research component.
+- PhD thesis must include at least 2 publications in peer-reviewed journals.
+
+Semester Timeline:
+- Odd Semester: August to December (16 weeks of instruction + 2 weeks exams)
+- Even Semester: January to May (16 weeks of instruction + 2 weeks exams)
+- Summer Term (optional): June to July (8 weeks, maximum 2 courses)
+- Mid-semester break: 1 week (after Week 8)
+- Study leave before end-semester exams: 3 days
+
+Backlog and Repeat Policy:
+- Students who fail a course (F grade) must repeat the course when it is next offered.
+- Maximum number of backlogs allowed: 4 courses. Students with more than 4 backlogs will not be promoted to the next year.
+- Backlog exams are conducted once per semester along with regular exams.
+- There is no limit on the number of attempts to clear a backlog.
+- The best grade obtained in repeated attempts is considered for CGPA calculation.

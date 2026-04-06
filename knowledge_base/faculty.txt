@@ -1,0 +1,100 @@
+Department of Computer Science - Faculty Information
+
+Dr. Ramesh Kumar - Professor and Head of Department
+Qualification: PhD in Computer Science from IIT Bombay
+Experience: 22 years
+Research Interests: Software Engineering, Formal Methods, Program Analysis
+Courses Taught: CS101 (Introduction to Programming), CS501 (Software Engineering)
+Office: Room CS-H01, CS Building, 2nd Floor
+Office Hours: Monday and Thursday, 3:00 PM - 5:00 PM
+Email: ramesh.kumar@nit-example.edu
+Phone: +91-1234-567801
+Publications: 85+ papers in international journals and conferences
+Awards: Best Teacher Award (2019), Outstanding Researcher Award (2021)
+
+Dr. Priya Sharma - Associate Professor
+Qualification: PhD in Computer Science from IISc Bangalore
+Experience: 15 years
+Research Interests: Algorithms, Graph Theory, Computational Geometry
+Courses Taught: CS201 (Data Structures and Algorithms), CS502 (Advanced Algorithms)
+Office: Room CS-205, CS Building, 2nd Floor
+Office Hours: Tuesday and Friday, 2:00 PM - 4:00 PM
+Email: priya.sharma@nit-example.edu
+Phone: +91-1234-567802
+Publications: 60+ papers in international journals and conferences
+Awards: Young Scientist Award (2015)
+
+Dr. Anita Desai - Associate Professor
+Qualification: PhD in Computer Science from IIT Delhi
+Experience: 14 years
+Research Interests: Database Systems, Data Mining, Big Data Analytics
+Courses Taught: CS301 (Database Management Systems), CS503 (Big Data Technologies)
+Office: Room CS-301, CS Building, 3rd Floor
+Office Hours: Wednesday and Friday, 10:00 AM - 12:00 PM
+Email: anita.desai@nit-example.edu
+Phone: +91-1234-567803
+Publications: 50+ papers in international journals and conferences
+
+Dr. Vikram Patel - Associate Professor
+Qualification: PhD in Computer Science from IIT Kanpur
+Experience: 12 years
+Research Interests: Operating Systems, Distributed Systems, Cloud Computing
+Courses Taught: CS302 (Operating Systems), CS504 (Cloud Computing)
+Office: Room CS-302, CS Building, 3rd Floor
+Office Hours: Monday and Wednesday, 4:00 PM - 5:30 PM
+Email: vikram.patel@nit-example.edu
+Phone: +91-1234-567804
+Publications: 45+ papers in international journals and conferences
+
+Dr. Meera Nair - Professor
+Qualification: PhD in Artificial Intelligence from Carnegie Mellon University
+Experience: 18 years
+Research Interests: Machine Learning, Deep Learning, Natural Language Processing, Computer Vision
+Courses Taught: CS401 (Machine Learning), CS451 (Artificial Intelligence)
+Office: Room CS-401, CS Building, 4th Floor
+Office Hours: Tuesday and Thursday, 3:30 PM - 5:00 PM
+Email: meera.nair@nit-example.edu
+Phone: +91-1234-567805
+Publications: 100+ papers in top-tier AI conferences (NeurIPS, ICML, CVPR)
+Awards: Best Paper Award at AAAI 2020, Distinguished Researcher Award 2022
+Research Lab: Artificial Intelligence and Machine Learning Lab (AI-ML Lab), Room CS-410
+
+Dr. Suresh Menon - Assistant Professor
+Qualification: PhD in Computer Networks from IIT Madras
+Experience: 8 years
+Research Interests: Computer Networks, Network Security, IoT
+Courses Taught: CS402 (Computer Networks), CS505 (Network Security)
+Office: Room CS-402, CS Building, 4th Floor
+Office Hours: Wednesday and Friday, 2:00 PM - 3:30 PM
+Email: suresh.menon@nit-example.edu
+Phone: +91-1234-567806
+Publications: 30+ papers in international journals and conferences
+
+Dr. Kavitha Rajan - Assistant Professor
+Qualification: PhD in Computer Science from IIIT Hyderabad
+Experience: 6 years
+Research Interests: Human-Computer Interaction, Web Technologies, Accessibility
+Courses Taught: CS202 (Web Development), CS303 (Human-Computer Interaction)
+Office: Room CS-206, CS Building, 2nd Floor
+Office Hours: Monday and Thursday, 10:00 AM - 12:00 PM
+Email: kavitha.rajan@nit-example.edu
+Phone: +91-1234-567807
+Publications: 25+ papers in international journals and conferences
+
+Dr. Arjun Reddy - Assistant Professor
+Qualification: PhD in Cybersecurity from NIT Trichy
+Experience: 5 years
+Research Interests: Cybersecurity, Cryptography, Blockchain Technology
+Courses Taught: CS403 (Cybersecurity), CS506 (Blockchain Technology)
+Office: Room CS-403, CS Building, 4th Floor
+Office Hours: Tuesday and Friday, 11:00 AM - 1:00 PM
+Email: arjun.reddy@nit-example.edu
+Phone: +91-1234-567808
+Publications: 20+ papers in international journals and conferences
+
+Department Contact:
+Department Office: Room CS-100, CS Building, Ground Floor
+Department Phone: +91-1234-567800
+Department Email: cs-dept@nit-example.edu
+Office Hours: Monday to Friday, 9:00 AM - 5:00 PM
+Website: www.nit-example.edu/cs
